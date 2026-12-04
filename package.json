@@ -48,7 +48,7 @@
     "@bitfinex/lib-js-util-promise": "^1.1.0",
     "@fastify/passport": "3.0.2",
     "@fastify/secure-session": "8.3.0",
-    "@tetherto/miningos-mock-control-service": "git+https://github.com/tetherto/miningos-mock-control-service.git",
+    "@tetherto/miningos-mock-control-service": "git+https://github.com/tetherto/miningos-mock-control-service.git#v1.1.0",
     "brittle": "3.16.3",
     "debug": "4.4.1",
     "passport-http": "0.3.0",
