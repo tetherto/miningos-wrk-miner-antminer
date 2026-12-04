@@ -15,7 +15,8 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  NODE_VERSION: "lts/*"
+  # pinned: yargs 17 cannot load on Node 26
+  NODE_VERSION: "24.x"
 
 jobs:
   security_checks:
