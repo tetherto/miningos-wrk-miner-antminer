@@ -15,6 +15,7 @@ concurrency:
   cancel-in-progress: true
 
 env:
+  # pinned: yargs 17 cannot load on Node 26
   NODE_VERSION: "24.x"
 
 jobs:
